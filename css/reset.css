@@ -1,0 +1,15 @@
+* {
+	padding: 0px;
+	margin: 0px;
+	border: none;
+  background: none;
+  border: none;
+  list-style-type: none;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+hr{
+  height: 1px;
+  width: 100%;
+  background: #e5e5e5b9;
+}
