@@ -175,6 +175,14 @@
 }
 
 @media screen and (min-width:992px) {
+  .main > .float > .float__right > .products > .product:hover{
+    border-top: 1px solid #46A358;
+
+    > .product__icons-hover{
+      display: flex;
+    }
+  }
+
   .main > .float > .float__left{
     display: flex;
     margin-top: 46px;
@@ -849,6 +857,28 @@
   > .product{
     display: flex;
     flex-direction: column;
+    position: relative;
+    border-top: 1px solid transparent;
+
+    > .product__icons-hover{
+      display: flex;
+      gap: 10px;
+      position: absolute;
+      left: 67px;
+      bottom: 57px;
+      display: none;
+
+      > .product__icons-hover__items{
+        width: 35px;
+        height: 35px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #fff;
+        padding: 7px;
+        border-radius: 4px;
+      }
+    }
 
     > .product__contaner{
       background: #FBFBFB;
